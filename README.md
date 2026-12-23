@@ -3,7 +3,7 @@
 
 I build systems that move real money and stay correct under retries, partial failures and concurrency.
 
-Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · AWS
+6.5 years · Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · AWS
 
 **[viren97.github.io](https://viren97.github.io)** — my website, with short animated reads on system design, concurrency and problem solving.
 
@@ -11,9 +11,10 @@ Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · 
 
 ### Impact
 - **Syfe (fintech):** designed and built the payments platform from scratch (HLD → LLD → prod). Other teams' services use it for every payment flow, and it handles **100k+ transactions/month**: e-GIRO/HSBC in-app funding over mTLS, wallet ledger, automated reconciliation. Led delivery across backend, frontend and QA.
-- **Tata 1mg:** replaced an unreliable shared notification platform with an in-house event-driven one serving **10+ services**; led the monolith → microservices migration.
+- **Tata 1mg:** replaced an unreliable shared notification platform with an in-house event-driven one serving **10+ services**; led the monolith → microservices migration; built a de-identification pipeline for user data deletion requests, with email and phone encrypted.
 - **Amazon:** split a database shared by several monoliths into its own domain service, removing a scaling bottleneck; built shadow/load-testing and data-replication tooling (saved ~1 week per test-env setup).
-- **Team:** hired and mentored interns and SDE1s (2 of 3 interns converted full-time); run design reviews; interview for system design, LLD and DSA.
+- **Security and data:** authentication and role-based access for APIs serving 100K+ users; mTLS with banks and certificate rotation; archived fast-growing tables and moved aged KYC documents in S3 to cheaper cold storage.
+- **Team:** hired and mentored interns and engineers who were promoted to the next level; run design reviews; interview for system design, LLD and DSA.
 
 ### Featured work
 | Repo | Problem it solves | Key decisions |
@@ -30,5 +31,5 @@ Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · 
 - Design docs and trade-offs before code
 
 ### Let's talk
-Open to **remote senior backend roles**, building reliable, high-scale systems that teams can depend on.
+Open to **SDE-3, senior backend and lead engineer roles** (remote, hybrid or on-site) and contract work, building reliable, high-scale systems that teams can depend on.
 [Website](https://viren97.github.io) · [LinkedIn](https://www.linkedin.com/in/virennpandey) · virennpandey@gmail.com
