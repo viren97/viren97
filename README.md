@@ -5,6 +5,8 @@ I build systems that move real money and stay correct under retries, partial fai
 
 Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · AWS
 
+**[viren97.github.io](https://viren97.github.io)** — my website, with short animated reads on system design, concurrency and problem solving.
+
 ---
 
 ### Impact
@@ -29,4 +31,4 @@ Ex-Amazon, Syfe, Tata 1mg · Kotlin/Java · Spring Boot · Kafka · Postgres · 
 
 ### Let's talk
 Open to **remote senior backend roles**, building reliable, high-scale systems that teams can depend on.
-[LinkedIn](https://www.linkedin.com/in/virennpandey) · virennpandey@gmail.com
+[Website](https://viren97.github.io) · [LinkedIn](https://www.linkedin.com/in/virennpandey) · virennpandey@gmail.com
